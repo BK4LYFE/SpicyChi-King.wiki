@@ -1,0 +1,1 @@
+This is where we will document how to make a non-code contribution to OpenMRS
