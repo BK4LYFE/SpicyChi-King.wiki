@@ -1,1 +1,1 @@
-Copyright (C) 2022 BK4LYFE Inc. and associated affiliates.
+Copyright © 2022 BK4LYFE Inc. and associated affiliates.
