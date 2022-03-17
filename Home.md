@@ -1,1 +1,10 @@
 Welcome to the SpicyChi-King wiki!
+
+
+## Decisions
+
+This community keeps a [[log of impactful decisions|Decisions]].
+
+1. Decisions need to be made should be opened as an issue and labeled as "decision". 
+2. Once a decision is made, the issue will be closed and an entry to the decision log will be added.
+
