@@ -1,3 +1,5 @@
 ## This is where we will document how to make a non-code contribution to OpenMRS
 
-Trello link to OpenMRS non-coding issues: https://trello.com/b/uSIAARXh/openmrs-documentation-roadmap
+Trello link to OpenMRS non-coding issues: https://trello.com/b/uSIAARXh/openmrs-documentation-roadmap (Still trying to figure out whether they have given up on using the Trello in favor of Jira)
+
+Current focus for non-coding contributions: editing wiki to remove/fix dead links.
