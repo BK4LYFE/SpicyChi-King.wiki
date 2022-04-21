@@ -10,4 +10,4 @@ This community keeps a [[log of impactful decisions|Decisions]].
 
 ## Progress
 
-We can [[log progress and efforts|Progress]]made in our attempts at making contributions to a Free and Open Source project.
+We can [[log progress and efforts|Progress]] made in our attempts at making contributions to a free and open source project.
