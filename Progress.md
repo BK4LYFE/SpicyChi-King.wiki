@@ -1,0 +1,1 @@
+This is where the team records progress and efforts that have been made in order to contribute the our chosen free and open source project.
