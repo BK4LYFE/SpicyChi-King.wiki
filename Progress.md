@@ -1,6 +1,6 @@
 This is where the team records progress and efforts that have been made in order to contribute the our chosen free and open source project.
 
-Summary, from project origins to 20 April 2022:
+##Summary, from project origins to 20 April 2022:
 
 After selecting the project, OpenMRS, we were tasked with gaining access to and becoming a part of the community. Each team member registered on the OpenMRS website, wiki, and Jira. We had to write messages to the moderators in order for approval to make contributions to the wiki and forums. A couple members had issues getting prompt responses for their request for access, but all members were eventually given access. 
 
@@ -12,6 +12,6 @@ After everyone had each made at least one non-code contribution, we were ready t
 
 Currently, the team members using Windows machines are having major problems related to Docker and compiling of the code.
 
-25 April 2022
+##25 April 2022
 
 Some members are still experiencing issues related to building and compiling the project. Other members have begun to troubleshoot issues related to the Jira ticket we decided to work on. However, we are having difficulties because the code is not compiling and updating the changes that are being made.
