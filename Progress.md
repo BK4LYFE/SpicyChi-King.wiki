@@ -11,3 +11,7 @@ Once we all had gained access and became a part of the OpenMRS community, our ne
 After everyone had each made at least one non-code contribution, we were ready to start working on a code contribution. However, in order to make a contribution, we all needed to be able to compile and run the code. Yet, this became a major blocker in terms of progress. OpenMRS has a pretty considerable code base in comparison with many open source projects. Forking, compiling, and running the code was no simple task. There are many steps needed to accomplish this. 
 
 Currently, the team members using Windows machines are having major problems related to Docker and compiling of the code.
+
+25 April 2022
+
+Some members are still experiencing issues related to building and compiling the project. Other members have begun to troubleshoot issues related to the Jira ticket we decided to work on. However, we are having difficulties because the code is not compiling and updating the changes that are being made.
