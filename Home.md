@@ -1,5 +1,8 @@
 Welcome to the SpicyChi-King wiki!
 
+## Purpose
+
+This wiki is meant as a tool to document research, progress, and work done to contribute to the free and open source project "OpenMRS".
 
 ## Decisions
 
