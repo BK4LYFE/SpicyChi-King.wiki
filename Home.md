@@ -1,4 +1,4 @@
-Welcome to the SpicyChi-King wiki!
+# Welcome to the SpicyChi-King wiki!
 
 ## Purpose
 
